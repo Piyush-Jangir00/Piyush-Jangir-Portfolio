@@ -1,3 +1,8 @@
+<img width="1880" height="966" alt="Portfolio" src="https://github.com/user-attachments/assets/c295235c-44a3-41fe-ac90-d4bbfc977f5a" />
+<img width="1881" height="976" alt="Portfolio2" src="https://github.com/user-attachments/assets/eba73494-aa6f-4079-bd7b-157860e284fa" />
+
+👋 Hi, I'm Piyush Jangir
+
 # 💫 About Me:
 🚀 Currently working on new ideas and projects<br>🤝 Open to collaboration and teamwork<br>💡 Always ready to help and support others<br>📚 Constantly learning and improving my skills<br>💬 Feel free to ask me anything<br>⚡ Fun fact: I love exploring new tech & challenges
 
